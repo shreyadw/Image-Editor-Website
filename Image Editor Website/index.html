@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="h1">Simple Image Editor</h1>
+
+        <label for="upload" class="file-upload">Upload Image</label>
+        <input type="file" id="upload" accept="image/*">
+
+        <div class="canvasContainer">
+            <canvas id="canvas"></canvas>
+        </div>
+        <div id="controls">
+            <lable>Brightness</lable>
+            <input class="p1" type="range" id="brightness" min="0" max="200" value="100">
+
+            <lable>Contrast</lable>
+            <input class="p1" type="range" id="contrast" min="0" max="200" value="100">
+
+            <lable>Grayscale</lable>
+            <input class="p1" type="range" id="grayscale" min="0" max="100" value="0">
+
+            <button id="download">Download Image</button>
+        </div>
+    </div>
+
+    <script src="script.js" charset="utf-8"></script>
+</body>
+
+</html>
